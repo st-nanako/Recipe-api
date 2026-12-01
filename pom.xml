@@ -9,7 +9,7 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>com.example</groupId>
-    <artifactId>Recipe-app</artifactId>
+    <artifactId>Recipe-api</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>Recipe-app</name>
     <description>Recipe-app</description>
