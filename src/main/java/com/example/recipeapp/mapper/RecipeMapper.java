@@ -19,7 +19,7 @@ public interface RecipeMapper {
     Recipes findRecipesByRecipeId(long recipeId);
     // 特定のレシピのタグ全件取得
     @Select("""
-            SELECT t.id,t.name  FROM recipe_tags AS rt INNER JOIN tags AS t ON rt.tag_id = t.id
+            SELECT t.id,t.name,t.created_at  FROM recipe_tags AS rt INNER JOIN tags AS t ON rt.tag_id = t.id
                            WHERE rt.recipe_id = #{recipeId}
             
             """)
