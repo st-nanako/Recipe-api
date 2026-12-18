@@ -1,7 +1,7 @@
-package com.example.recipeapp.exception.handler;
+package com.example.recipeapp.exception;
 
 public class LoginArgumentNotValidException extends RuntimeException {
-  public LoginArgumentNotValidException(String message) {
-    super(message);
-  }
+    public LoginArgumentNotValidException(String message) {
+        super(message);
+    }
 }

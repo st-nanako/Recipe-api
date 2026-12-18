@@ -1,7 +1,7 @@
 package com.example.recipeapp.exception;
 
 public class UserRegistrationException extends RuntimeException {
-  public UserRegistrationException(String message) {
-    super(message);
-  }
+    public UserRegistrationException(String message) {
+        super(message);
+    }
 }
